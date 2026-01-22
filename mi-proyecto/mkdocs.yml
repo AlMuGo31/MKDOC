@@ -1,0 +1,12 @@
+site_name: Proyecto de redes-Uso de Mkdocs
+theme: material
+language: es
+
+nav:
+Inicio: Inicio.md
+Introduccion: Introduccion.md
+Instalación/Requisitos: Instalacion y requisitos.md
+Uso/Funcionamiento: Uso y funcionamiento.md
+Conclusiones o mejoras futuras: Conclusiones.md
+
+
